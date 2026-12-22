@@ -43,8 +43,8 @@ Agent không phán sống chết, không chẩn đoán bệnh, không khuyên t�
 
 | Máy | Lệnh |
 |---|---|
-| Windows (PowerShell) | `git clone https://github.com/<tài-khoản>/tu-vi $HOME\Documents\GitHub\tu-vi` |
-| Mac / Ubuntu | `git clone https://github.com/<tài-khoản>/tu-vi ~/Documents/GitHub/tu-vi` |
+| Windows (PowerShell) | `git clone https://github.com/Duck712/Tu-vi $HOME\Documents\GitHub\tu-vi` |
+| Mac / Ubuntu | `git clone https://github.com/Duck712/Tu-vi ~/Documents/GitHub/tu-vi` |
 
 (Hoặc dùng GitHub Desktop: **File → Clone repository → URL**.)
 
