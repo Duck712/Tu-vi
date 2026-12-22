@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "tuvi": {"command": "{{PY}}", "args": ["-m", "tuvi_mcp"]}
+  }
+}

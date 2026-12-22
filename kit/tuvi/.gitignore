@@ -1,0 +1,5 @@
+# Dữ liệu cá nhân — không đưa lên git
+ho-so/*
+!ho-so/_TEMPLATE.md
+luan/*
+!luan/_TEMPLATE.md

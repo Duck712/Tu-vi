@@ -1,0 +1,12 @@
+{
+  "$comment": "Phần cấu hình của tuvi-agent — install.py GỘP vào .claude/settings.json. Cho phép MCP tuvi và script tinh.py chạy không hỏi quyền; chặn đăng Artifact/Docs vì ngày giờ sinh, ảnh mặt/tay là dữ liệu cá nhân.",
+  "permissions": {
+    "allow": ["mcp__tuvi", "Bash({{PY}} .claude/tuvi-scripts/tinh.py:*)", "PowerShell(& {{PY}} .claude/tuvi-scripts/tinh.py:*)"],
+    "deny": ["Artifact", "ArtifactComments", "ArtifactData", "mcp__claude_ai_Claude_Docs"]
+  },
+  "hooks": {
+    "SessionStart": [
+      {"hooks": [{"type": "command", "command": "{{PY}}", "args": ["${CLAUDE_PROJECT_DIR}/.claude/tuvi-scripts/hook_session.py"]}]}
+    ]
+  }
+}
